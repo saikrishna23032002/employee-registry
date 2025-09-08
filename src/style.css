@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  margin:0;
+  box-sizing: border-box;
+}
+nav{
+  display:flex;
+   justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px ;
+}
+nav>h1{
+   font-weight: 400;
+}
+nav>button{
+   background-color: rgb(108, 108, 225);
+    border: none;
+    border-radius: 3px;
+    padding: 6px;
+    color: white;
+}
+
+/* Dark Mode Styles */
+
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Form container */
+form {
+  width: 100%;
+  max-width: 500px;
+  margin: 50px auto;
+  background-color: #5b4e5c;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(144, 68, 137, 0.6);
+   
+}
+
+/* Optional form heading */
+form h2 {
+  text-align: center;
+  color: #c07bcf;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color:white;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="tel"],
+input[type="file"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #2a2a2a;
+  color: #f0f0f0;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+input[type="tel"]:focus {
+  border-color: #c03ce0;
+  box-shadow: 0 0 0 3px rgba(123, 23, 136, 0.3);
+  outline: none;
+}
+
+/* Submit button */
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #6c3370;
+  color: whitesmoke;
+  border: 2px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+/* Go to home button */
+button {
+  display: block;
+  width: fit-content;
+  margin: 30px auto 0;
+  padding: 10px 20px;
+  background-color: #4d0264;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+
+/* Image preview */
+img {
+  display: block;
+  max-width: 120px;
+  height: auto;
+  margin: 10px auto;
+  border-radius: 50%;
+  border: 3px solid #00bcd4;
+  object-fit: cover;
+}
